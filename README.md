@@ -104,4 +104,4 @@ Configure `strict: "true"` para fallar el workflow si la puntuación es inferior
 
 Distribuido bajo la Licencia MIT. Consulte [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. Todos los derechos reservados.
